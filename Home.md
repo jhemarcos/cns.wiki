@@ -2,8 +2,8 @@ O CNS tem como objetivo integrar os serviços oferecidos pelo Datasus, facilitan
 
 # Sumário
 
-1. Identificação
-1. Projeto
+1. [Documentação](https://github.com/jhemarcos/cns/wiki/Documenta%C3%A7%C3%A3o)
+1. [Projeto](https://github.com/jhemarcos/cns/wiki/Projeto)
 
 # Links Úteis
 
