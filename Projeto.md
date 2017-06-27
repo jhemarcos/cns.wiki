@@ -85,10 +85,8 @@ Desenvolvedor          | Bruno Messias
 
 
 # 3 - Requisitos
-O propósito dos Requisitos é garantir o entendimento especifico do que deve ser feito baseado no escopo apresentado. Sendo que deve ser feito tanto os Requisitos Funcionais quanto os Não Funcionais.
-## 3.1 - Requisitos Funcionais
-**[RF-01]** Realizar Consulta pela data de atualização 
-
-## 3.2 - Requisitos Não Funcionais
-
-# 4 - Tarefas
+* O software deve incluir recurso para verificar número do CNS. Veja aqui algoritmo de validação do CNS (número).
+* O software deverá ser gerado em um único arquivo (cns.jar).
+* A classe CNS, contida no arquivo cns.jar, deverá conter métodos, um ou mais pertinentes a cada uma das possíveis requisições que podem ser enviadas para o barramento do SUS.
+* A classe CNS deverá funcionar como façade para acesso aos serviços oferecidos pelo barramento.
+* Deve incluir definição de estratégia para manutenção da credencial de acesso ao serviço de tal forma que não comprometa a segurança.
