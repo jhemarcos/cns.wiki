@@ -5,11 +5,13 @@ Binários e dependências para Maven, Ivy, Gradle e outros podem ser encontrados
 
 Exemplo para o Maven:
 
+```xml
 <dependency>
     <groupId>br.com.jhemarcos</groupId>
     <artifactId>cns</artifactId>
     <version>1.0.0</version>
 </dependency>
+```
 
 ## Obtendo a instância do CNS
 Para ter acesso aos serviços do barramento, instancie um objeto ConexaoDatasusImpl informando seu usuário e senha conforme especificações de acesso a homologação ou produção. Depois use esse objeto para instanciar a classe CnsDatasus.
