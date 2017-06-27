@@ -9,7 +9,6 @@
 * [3 - Requisitos](#3-requisitos)
   * [3.1 - Requisitos Funcionais](#31-requisitos-funcionais)
   * [3.2 - Requisitos Não Funcionais](#32-requisitos-não-funcionais)
-* [4 - Tarefas](#4-tarefas)
 
 # 1 - Introdução
 ## 1.1 - Propósito do Documento de Gerenciamento
